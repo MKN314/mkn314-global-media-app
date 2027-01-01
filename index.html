@@ -338,3 +338,25 @@
 
 </body>
 </html>
+<!-- MKN314 Supabase Connection -->
+
+<!-- بخش اول: بارگذاری کتابخانه Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- بخش دوم: تنظیم آدرس پروژه و کلید عمومی -->
+<script>
+const MKN314_SUPABASE_URL = "https://rzcdbozyfujfiawilarg.supabase.co";
+
+const MKN314_SUPABASE_KEY = "sb_publishable_rcSWSOba0bc1GqPrg0HW5w_ockRyxtd";
+
+<!-- بخش سوم: ایجاد اتصال برنامه -->
+window.mkn314Supabase = window.supabase.createClient(
+  MKN314_SUPABASE_URL,
+  MKN314_SUPABASE_KEY
+);
+
+console.log("MKN314 Supabase connected");
+</script>
+
+</body>
+</html>
