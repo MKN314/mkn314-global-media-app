@@ -355,7 +355,55 @@
 
     console.log("MKN314 Supabase connected");
   </script>
+document.getElementById("headline").textContent = language.headline;
+      document.getElementById("description").textContent = language.description;
+      document.getElementById("tvTitle").textContent = language.tvTitle;
+      document.getElementById("tvDescription").textContent = language.tvDescription;
+      document.getElementById("tvLink").textContent = language.tvButton;
+      document.getElementById("newsTitle").textContent = language.newsTitle;
+      document.getElementById("newsDescription").textContent = language.newsDescription;
+      document.getElementById("newsLink").textContent = language.newsButton;
+      document.getElementById("footerText").textContent = language.footer;
+    }
 
+    languageSelect.addEventListener("change", function () {
+      changeLanguage(this.value);
+    });
+
+    changeLanguage("fa");
+  </script>
+
+  <!-- MKN314 Service Worker -->
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .then(() => console.log("MKN314 PWA is ready"))
+          .catch(error => console.error("PWA error:", error));
+      });
+    }
+  </script>
+
+  <!-- MKN314 Supabase Connection -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script>
+    const MKN314_SUPABASE_URL =
+      "https://rzcdbozyfujfiawilarg.supabase.co";
+
+    const MKN314_SUPABASE_KEY =
+      "sb_publishable_rcSWSOba0bc1GqPrg0HW5w_ockRyxtd";
+
+    window.mkn314Supabase = window.supabase.createClient(
+      MKN314_SUPABASE_URL,
+      MKN314_SUPABASE_KEY
+    );
+
+    console.log("MKN314 Supabase connected");
+  </script>
+
+</body>
+</html>
 </body>
 </html>
 
