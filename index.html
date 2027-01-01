@@ -1,1 +1,340 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="MKN314 – Independent Global Media. International news and live television in one platform.">
+  <link rel="manifest" href="./manifest.json">
+  <title>MKN314 – Independent Global Media</title>
 
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Tahoma, sans-serif;
+      background: linear-gradient(145deg, #071426, #102a45);
+      color: #ffffff;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      color: #e8c46a;
+      font-size: 27px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    select {
+      padding: 10px 14px;
+      border-radius: 9px;
+      border: 1px solid #d5b45b;
+      background: #10243a;
+      color: white;
+      font-size: 15px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 75px 15px 55px;
+    }
+
+    .hero h1 {
+      color: #e8c46a;
+      font-size: clamp(30px, 6vw, 52px);
+      margin-bottom: 12px;
+    }
+
+    .hero h2 {
+      font-size: clamp(20px, 4vw, 29px);
+      margin: 12px 0;
+    }
+
+    .hero p {
+      color: #c4d0df;
+      line-height: 2;
+      font-size: 17px;
+      max-width: 750px;
+      margin: 15px auto;
+    }
+
+    .platforms {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      padding: 20px 0 65px;
+    }
+
+    .card {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(232,196,106,.35);
+      border-radius: 18px;
+      padding: 32px 24px;
+      text-align: center;
+      transition: transform .2s, background .2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,.11);
+    }
+
+    .symbol {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: #e8c46a;
+      font-size: 25px;
+      margin: 10px 0;
+    }
+
+    .card p {
+      color: #c4d0df;
+      line-height: 1.9;
+      min-height: 55px;
+    }
+
+    .link {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 13px 25px;
+      border-radius: 9px;
+      background: #d9b75d;
+      color: #071426;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .link:hover {
+      background: #f0d68e;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      border-top: 1px solid rgba(255,255,255,.12);
+      color: #aebdce;
+      line-height: 2;
+    }
+
+    footer strong {
+      color: #e8c46a;
+    }
+
+    @media(max-width: 650px) {
+      .platforms {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 48px;
+      }
+
+      .header-content {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container header-content">
+      <div class="logo">MKN314</div>
+
+      <select id="languageSelect" aria-label="Select language">
+        <option value="fa">فارسی</option>
+        <option value="en">English</option>
+        <option value="ku">کوردی سۆرانی</option>
+        <option value="ar">العربية</option>
+        <option value="tr">Türkçe</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>MKN314</h1>
+      <h2 id="headline">رسانه مستقل جهانی</h2>
+      <p id="description">
+        اخبار بین‌المللی و تلویزیون زنده در یک پلتفرم مستقل رسانه‌ای.
+      </p>
+    </section>
+
+    <section class="platforms">
+
+      <article class="card">
+        <div class="symbol">📺</div>
+        <h3 id="tvTitle">MKN314 TV</h3>
+        <p id="tvDescription">
+          تلویزیون زنده و شبکه‌های رسانه‌ای جهان.
+        </p>
+        <a
+          class="link"
+          id="tvLink"
+          href="https://mkn314.github.io/mkn314-tv/#studio"
+          target="_blank"
+          rel="noopener noreferrer">
+          ورود به تلویزیون
+        </a>
+      </article>
+
+      <article class="card">
+        <div class="symbol">📰</div>
+        <h3 id="newsTitle">MKN314 News</h3>
+        <p id="newsDescription">
+          اخبار مستقل، گزارش‌ها و رویدادهای جهان.
+        </p>
+        <a
+          class="link"
+          id="newsLink"
+          href="https://mkn314.wordpress.com/"
+          target="_blank"
+          rel="noopener noreferrer">
+          ورود به خبرگزاری
+        </a>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>MKN314 – Independent Global Media</strong>
+    <br>
+    <span id="footerText">رسانه مستقل جهانی</span>
+    <br>
+    ℳ𝒦𝒩³¹⁴
+  </footer>
+
+  <script>
+    const translations = {
+      fa: {
+        headline: "رسانه مستقل جهانی",
+        description: "اخبار بین‌المللی و تلویزیون زنده در یک پلتفرم مستقل رسانه‌ای.",
+        tvTitle: "MKN314 TV",
+        tvDescription: "تلویزیون زنده و شبکه‌های رسانه‌ای جهان.",
+        tvButton: "ورود به تلویزیون",
+        newsTitle: "MKN314 News",
+        newsDescription: "اخبار مستقل، گزارش‌ها و رویدادهای جهان.",
+        newsButton: "ورود به خبرگزاری",
+        footer: "رسانه مستقل جهانی"
+      },
+
+      en: {
+        headline: "Independent Global Media",
+        description: "International news and live television in one independent media platform.",
+        tvTitle: "MKN314 TV",
+        tvDescription: "Live television and international media channels.",
+        tvButton: "Open Television",
+        newsTitle: "MKN314 News",
+        newsDescription: "Independent news, reports and global events.",
+        newsButton: "Open News Agency",
+        footer: "Independent Global Media"
+      },
+
+      ku: {
+        headline: "میدیای سەربەخۆی جیهانی",
+        description: "هەواڵی نێودەوڵەتی و تەلەڤیزیۆنی ڕاستەوخۆ لە یەک پلاتفۆرمی میدیایی سەربەخۆدا.",
+        tvTitle: "MKN314 TV",
+        tvDescription: "تەلەڤیزیۆنی ڕاستەوخۆ و کەناڵە میدیاییەکانی جیهان.",
+        tvButton: "چوونە ناو تەلەڤیزیۆن",
+        newsTitle: "MKN314 News",
+        newsDescription: "هەواڵی سەربەخۆ، ڕاپۆرت و ڕووداوەکانی جیهان.",
+        newsButton: "چوونە ناو ئاژانسی هەواڵ",
+        footer: "میدیای سەربەخۆی جیهانی"
+      },
+
+      ar: {
+        headline: "الإعلام العالمي المستقل",
+        description: "الأخبار الدولية والتلفزيون المباشر في منصة إعلامية مستقلة واحدة.",
+        tvTitle: "MKN314 TV",
+        tvDescription: "التلفزيون المباشر والقنوات الإعلامية العالمية.",
+        tvButton: "دخول التلفزيون",
+        newsTitle: "MKN314 News",
+        newsDescription: "الأخبار المستقلة والتقارير والأحداث العالمية.",
+        newsButton: "دخول وكالة الأخبار",
+        footer: "الإعلام العالمي المستقل"
+      },
+
+      tr: {
+        headline: "Bağımsız Küresel Medya",
+        description: "Uluslararası haberler ve canlı televizyon tek bir bağımsız medya platformunda.",
+        tvTitle: "MKN314 TV",
+        tvDescription: "Canlı televizyon ve uluslararası medya kanalları.",
+        tvButton: "Televizyonu Aç",
+        newsTitle: "MKN314 News",
+        newsDescription: "Bağımsız haberler, raporlar ve dünya olayları.",
+        newsButton: "Haber Ajansını Aç",
+        footer: "Bağımsız Küresel Medya"
+      }
+    };
+
+    const languageSelect = document.getElementById("languageSelect");
+
+    function changeLanguage(languageCode) {
+      const language = translations[languageCode];
+
+      if (!language) return;
+
+      document.documentElement.lang = languageCode;
+      document.documentElement.dir =
+        (languageCode === "en" || languageCode === "tr")
+          ? "ltr"
+          : "rtl";
+
+      document.getElementById("headline").textContent = language.headline;
+      document.getElementById("description").textContent = language.description;
+      document.getElementById("tvTitle").textContent = language.tvTitle;
+      document.getElementById("tvDescription").textContent = language.tvDescription;
+      document.getElementById("tvLink").textContent = language.tvButton;
+      document.getElementById("newsTitle").textContent = language.newsTitle;
+      document.getElementById("newsDescription").textContent = language.newsDescription;
+      document.getElementById("newsLink").textContent = language.newsButton;
+      document.getElementById("footerText").textContent = language.footer;
+    }
+
+    languageSelect.addEventListener("change", function () {
+      changeLanguage(this.value);
+    });
+
+    changeLanguage("fa");
+  </script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .then(() => console.log("MKN314 PWA is ready"))
+          .catch(error => console.error("PWA error:", error));
+      });
+    }
+  </script>
+
+</body>
+</html>
