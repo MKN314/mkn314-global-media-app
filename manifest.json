@@ -1,14 +1,1 @@
-{
-  "name": "MKN314 – Global Media & News",
-  "short_name": "MKN314",
-  "description": "Independent Global Media, News and Live Television",
-  "start_url": "/mkn314-global-media-app/",
-  "scope": "/mkn314-global-media-app/",
-  "display": "standalone",
-  "orientation": "any",
-  "background_color": "#071426",
-  "theme_color": "#071426",
-  "lang": "fa",
-  "dir": "rtl",
-  "categories": ["news", "entertainment"]
-}
+
