@@ -1,0 +1,46 @@
+tv:"Watch TV", news:"Read News"
+      },
+      fa: {
+        dir:"rtl", subtitle:"رسانه مستقل جهانی",
+        intro:"تلویزیون زنده و خبرگزاری مستقل بین‌المللی در یک پلتفرم واحد.",
+        tvdesc:"تلویزیون زنده بین‌المللی.",
+        newsdesc:"خبرگزاری مستقل بین‌المللی.",
+        tv:"تماشای تلویزیون", news:"مطالعه اخبار"
+      },
+      ku: {
+        dir:"rtl", subtitle:"میدیای سەربەخۆی جیهانی",
+        intro:"هەواڵ و تەلەڤیزیۆنی زیندووی نێودەوڵەتی لە یەک پلاتفۆرمدا.",
+        tvdesc:"تەلەڤیزیۆنی زیندووی نێودەوڵەتی.",
+        newsdesc:"هەواڵی سەربەخۆی نێودەوڵەتی.",
+        tv:"بینینی تەلەڤیزیۆن", news:"خوێندنەوەی هەواڵ"
+      },
+      ar: {
+        dir:"rtl", subtitle:"إعلام عالمي مستقل",
+        intro:"نجمع الصحافة المستقلة والأخبار الدولية والتلفزيون المباشر في منصة واحدة.",
+        tvdesc:"تلفزيون دولي مباشر.",
+        newsdesc:"أخبار دولية مستقلة.",
+        tv:"مشاهدة التلفزيون", news:"قراءة الأخبار"
+      },
+      tr: {
+        dir:"ltr", subtitle:"Bağımsız Küresel Medya",
+        intro:"Bağımsız gazetecilik, uluslararası haberler ve canlı televizyon tek platformda.",
+        tvdesc:"Uluslararası canlı televizyon.",
+        newsdesc:"Bağımsız uluslararası haberler.",
+        tv:"TV İzle", news:"Haberleri Oku"
+      }
+    };
+
+    document.getElementById("language").addEventListener("change", e => {
+      const lang = translations[e.target.value];
+      document.documentElement.lang = e.target.value;
+      document.documentElement.dir = lang.dir;
+      document.getElementById("subtitle").textContent = lang.subtitle;
+      document.getElementById("intro").textContent = lang.intro;
+      document.getElementById("tvdesc").textContent = lang.tvdesc;
+      document.getElementById("newsdesc").textContent = lang.newsdesc;
+      document.getElementById("tvlink").textContent = lang.tv;
+      document.getElementById("newslink").textContent = lang.news;
+    });
+  </script>
+</body>
+</html>
